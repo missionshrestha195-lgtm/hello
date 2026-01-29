@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="left">Mission's Portfolio</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+    </ul>
+</nav>
+</header>
+
+<main>
+
+<!-- ===== HERO / HOME ===== -->
+<section id="home" class="firstSection">
+    <div class="leftSection">
+        <h1>Hello! I'm <span class="purple">Mission Shrestha</span></h1>
+        <p>I focus on <span id="element"></span></p>
+
+        <div class="btns">
+            <button class="btn btn-primary">Hire Me</button>
+            <button class="btn btn-outline">Download CV</button>
+        </div>
+    </div>
+
+    <div class="rightSection">
+        <img src="bg.png">
+    </div>
+</section>
+
+<hr>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience" class="secondSection">
+    <span class="text-grey">What I have done so far</span>
+    <h1>Work Experience</h1>
+
+    <div class="timeline">
+        <div class="container">
+            <div class="content">
+                <h2>Frontend Developer</h2>
+                <h3>ABC Tech Solutions | 2024 - Present</h3>
+                <p>Developed responsive websites using HTML, CSS and JavaScript.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content">
+                <h2>Web Designer</h2>
+                <h3>Creative Studio | 2023 - 2024</h3>
+                <p>Designed modern layouts and portfolios for clients.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content">
+                <h2>Intern Developer</h2>
+                <h3>Startup Hub | 2022 - 2023</h3>
+                <p>Assisted in building small web apps and fixing bugs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="educationSection">
+    <span class="text-grey">My academic journey</span>
+    <h1>Education</h1>
+
+    <div class="timeline">
+        <div class="container">
+            <div class="content">
+                <h2>Bachelor in Computer Application</h2>
+                <h3>Nagarjuna College of IT | 2022 - Present</h3>
+                <p>Currently pursuing Bachelor's degree in BCA. Learning web development, programming, database systems and software engineering.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content">
+                <h2>+2 (Management Faculty)</h2>
+                <h3>Liverpool College | GPA: 3.71</h3>
+                <p>Studied business, accounting and computer fundamentals while building strong analytical and communication skills.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="content">
+                <h2>SEE (Secondary Education)</h2>
+                <h3>Gyan Niketan School | GPA: 3.60</h3>
+                <p>Completed secondary level education with strong academic foundation in mathematics, science and computer studies.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="projectsSection">
+    <span class="text-grey">My recent work</span>
+    <h1>Projects</h1>
+    <br><br>
+
+    <div class="projectsGrid">
+        <!-- Project 1 -->
+        <div class="projectCard">
+            <h2>Portfolio Website</h2>
+            <p>Personal responsive portfolio website built using HTML, CSS and JavaScript.</p>
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JS</span>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="projectCard">
+            <h2>Student Management System</h2>
+            <p>Console based management system using C programming with file handling.</p>
+            <div class="tags">
+                <span>C</span>
+                <span>File Handling</span>
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="projectCard">
+            <h2>To-Do App</h2>
+            <p>Task manager app with add, delete and save features using JavaScript.</p>
+            <div class="tags">
+                <span>JS</span>
+                <span>LocalStorage</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contactSection">
+    <span class="text-grey">Get in touch</span>
+    <h1>Contact Me</h1>
+
+    <div class="contactContainer">
+        <!-- Left info -->
+        <div class="contactInfo">
+            <h2>Let's talk</h2>
+            <p>Email: mission@example.com</p>
+            <p>Phone: +977 98XXXXXXXX</p>
+            <p>Location: Nepal</p>
+            <p>Feel free to contact me for projects, internships, or collaboration opportunities.</p>
+        </div>
+
+        <!-- Right form -->
+        <form class="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit" class="contactBtn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<hr>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footerContainer">
+        <div class="footerLeft">
+            <h2>Mission's Portfolio</h2>
+            <p>© 2026 Mission Shrestha. All rights reserved.</p>
+        </div>
+
+        <div class="footerRight">
+            <h3>Follow Me</h3>
+            <div class="socialLinks">
+                <a href="https://github.com/missionshrestha195-lgtm" target="_blank">GitHub</a>
+                <a href="https://np.linkedin.com/" target="_blank">LinkedIn</a>
+                <a href="https://x.com/" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</main>
+
+<!-- ===== TYPED.JS ===== -->
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+<script>
+var typed = new Typed('#element', {
+    strings: [
+        'building interactive websites',
+        'creating responsive web apps',
+        'designing modern user interfaces',
+        'turning ideas into digital solutions'
+    ],
+    typeSpeed: 60,
+    backSpeed: 40,
+    loop: true
+});
+</script>
+
+</body>
+</html>
